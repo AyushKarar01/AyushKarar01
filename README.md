@@ -1,4 +1,4 @@
-# Hi, I'm Ayush Karar 👋
+# Hello there! I'm Ayush Karar 👋
 
 ### Computer Science Student | Aspiring Software Developer
 
