@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Ayush Karar 👋
 
-<!--
-**AyushKarar01/AyushKarar01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about technology, software development, and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Studying Computer Science Engineering (IoT, CS, BT).
+- 💻 Interested in Full Stack Development and Artificial Intelligence.
+- 🌱 Currently learning Java, Python, DSA and Web Development.
+- 🚀 Building projects and improving my development skills.
+- 🤝 Open to collaboration and learning opportunities.
+
+### 🛠️ Technologies & Tools
+
+**Programming Languages**
+
+Java | Python | C | JavaScript
+
+**Web Development**
+
+HTML | CSS | JavaScript | React
+
+**Tools**
+
+Git | GitHub | VS Code
+
+### 🚀 Connect With Me
+
+- LinkedIn: https://linkedin.com/in/ayush-karar-163462325
+- GitHub: https://github.com/AyushKarar01
+
+---
+
+⭐ Thanks for visiting my profile!
